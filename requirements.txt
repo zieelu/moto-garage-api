@@ -1,5 +1,9 @@
 fastapi==0.168.0
+# Starlette i Pydantic to zależności FastAPI; przypięte, żeby każdy instalował
+# te same wersje, z którymi przechodzą testy.
+starlette==1.7.0
+pydantic==2.13.5
 uvicorn==0.54.0
 # testy
 pytest==9.1.1
-httpx==0.29.0
+httpx2==2.18.1
